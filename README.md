@@ -1,2 +1,4 @@
 # first-time
-first time using github
+first time using GitHub
+born in June
+favorite color yellow
